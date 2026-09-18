@@ -1,3 +1,3 @@
 # FlyPredictome cluster structures — part 2
 
-Overflow structure-bundle host for [FlyPredictome cluster structures](https://github.com/flyark/FlyPredictome-cluster-structures).
+Structure-bundle data host for the [FlyPredictome higher-order complex catalog](https://flyark.github.io/FlyPredictome-higher-order-complex/).
